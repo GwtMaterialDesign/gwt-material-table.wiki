@@ -6,6 +6,7 @@
 - Clean up and fix InfiniteDataView loading issues.
 - Clean up and refactoring of the Data Pager.
 - Supports for Remote sorting
+- Make possible to load data asychronously with DataSource
 
 ###Version 1.0-rc2
 - Bug Fixes
