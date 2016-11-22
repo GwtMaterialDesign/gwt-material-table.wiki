@@ -1,3 +1,12 @@
+###Version 1.0-rc3
+- Clean up pom.xml.
+- Fix potential compilation issues.
+- Added support for more complex column/cell styling.
+- Supports for Remote Sorting
+- Clean up and fix InfiniteDataView loading issues.
+- Clean up and refactoring of the Data Pager.
+- Supports for Remote sorting
+
 ###Version 1.0-rc2
 - Bug Fixes
   - Potential Menu Bug
