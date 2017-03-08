@@ -1,3 +1,10 @@
+###Version 1.0-rc4
+- Fixed issue on Table Container that is not clearing every time we call onLoad() twice.
+- Improve tear down when the table is detached.
+- Fixed Table is loaded several times #28
+- Give access to the clear methods. (Fixes #29)
+-  Provide the row model in row expansions.
+
 ###Version 1.0-rc3
 - Clean up pom.xml.
 - Fix potential compilation issues.
