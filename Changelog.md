@@ -1,3 +1,33 @@
+### Version 2.0-rc6
+- Upgrade GWT Version to 2.8.1
+- Bug Fixes (Thanks @BenDol)
+  - #60, #39, #34, (Thanks @reofake), #35
+  - Fixed the jittering in InfiniteDataView.
+  - Resolved an optimization issue (categories current index wasn't being update properly).
+  - Also added open/close category methods for convenience.
+  - Fix a bug with shift + row selecting & added row collapse(d) events.
+
+- New Features (Thanks @BenDol)
+  - Added addCategory(String) for adding categories manually.
+  - Expose the row components API.
+  - Add updateRow and getRowByModel.
+  - Implement autoSort property to Columns.
+  - Implement rendering events for two use cases:
+	- RENDERED: Called when 'setRowData' calls finish rendering. Guaranteed to only be called once from the data set render, ignoring sort renders and refreshView renders.
+	- COMPONENTS_RENDERED: Each time components are rendered, which includes sorting renders and refreshView() renders.
+
+- Enhancements (Thanks @BenDol)
+  - Rename onScrollY to onVerticalScroll.
+  - Improve the buffer calculations for InfiniteDataView.
+  - Use width: 100% rather than assigning manual widths.
+  - Account for the indexOffset when rendering bottomBuffer.
+  - Compress the new Javascript changes.
+  -	Fix a top clipping issue with the stick header.
+  - Improvements for the category accessibility.
+  - Major loading improvements to address #19 & #11.
+  - Implement openByDefault property to CategoryComponent.
+  - Check the category component default open property before attaching an event.
+
 ### Version 2.0-rc5
 - Updated documentation links for MD Specifications
 - Version change - from 1.0 - 2.0 (Sync all GMD Versions)
