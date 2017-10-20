@@ -1,3 +1,26 @@
+### Version 2.0-rc7
+- Fix a setRowHeight bug now all renderer properties are copied. 
+- This was in the case of setting your own custom renderer would reset the row renderer properties.
+- Added a easy sort to the API & setHeight to CategoryComponent.
+- Added HasEnabled to the RowComponent.
+- Only apply box shadow to the expanded category row.
+- Update the row disabled styling.
+- Compiler optimizations.
+- Fix the scroll bar issue on Safari.
+- Fix issues with the cell widths on subheaders.
+- Fix the right gap with categories and sticky header.
+- Added MapDataSource to support category infinite loading.
+- Make MapDataSource#add Collection rather than List.
+- Fix an alignment issue with subheaders.
+- Fixed an issue turning off categories.
+- Test Rework and optimization
+- Replace all JQuery events with GWT events.
+- Fix a row clear issue when the table is not attached.
+- Also fixed a scroll bar width issue in the subheaders and stickyth.
+- Fix #104 - we won't stop propagating on the row tab. 
+- Fix #102 - events are now loaded correctly.
+- Reworked MaterialDataPager.
+
 ### Version 2.0-rc6
 - Upgrade GWT Version to 2.8.1
 - Bug Fixes (Thanks @BenDol)
