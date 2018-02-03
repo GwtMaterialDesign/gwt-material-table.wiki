@@ -1,3 +1,9 @@
+### Version 2.0.1
+- GMD Core Bug Fixes
+
+### Version 2.0
+- Upgraded GWT Version to 2.8.2
+
 ### Version 2.0-rc7
 - Fix a setRowHeight bug now all renderer properties are copied. 
 - This was in the case of setting your own custom renderer would reset the row renderer properties.
