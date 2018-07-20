@@ -1,3 +1,22 @@
+### Version 2.1
+- Frozen DataTable
+- Performance Optimization (Data Pager, Sort Rendering, Firefox)
+- Improvements for the Category Accessibility
+- Add support to open / close CategoryComponent from the object itself.
+- Refactor ` unselect ` to ` deselect `
+- Responsive Support
+- X-Browser Fixes
+- Add Row VisibleEvent for guaranteed row visibility upon rendering
+- Improve emulateYScroll top clipping
+- DataPager can now set it's Page Selection whether (`PageNumberBox` or `PageListBox`)
+- Bug Fixes
+  - #128, #136, #145 
+- Other fixes
+  - Fixed bug with visible headers
+  - Fixed an issue with Safari 9+ browsers failing to render the div position
+  - Fixed sticky header clipping and positioning
+  
+
 ### Version 2.0.1
 - GMD Core Bug Fixes
 
