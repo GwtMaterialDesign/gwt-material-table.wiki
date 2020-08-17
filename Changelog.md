@@ -1,3 +1,13 @@
+### Release 2.4.0
+* Migration to JQuery 3.5.1 and GWT 2.9
+* DataTable should return column instance after adding to allow for builder chain pattern
+* Added selectRow(T model) on datatable.
+* DataTable fixed webkitscrollbar height
+* Fixed datatable row styles affecting the date picker dark mode style.
+* Convert all related Objects to be TypeSafe. (Includes JQueryMutate and JQueryExtElement).
+* Resolve infinite data table category issues
+
+
 ### Version 2.1
 - Frozen DataTable
 - Performance Optimization (Data Pager, Sort Rendering, Firefox)
